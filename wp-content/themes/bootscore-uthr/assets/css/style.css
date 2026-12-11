@@ -5290,6 +5290,10 @@ input:-ms-input-placeholder, textarea:-ms-input-placeholder {
   line-height: 18px;
   color: #999999;
 }
+.product_tags ul li + li::before {
+  content: ",";
+  color: #999999;
+}
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .product_d_info {
